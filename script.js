@@ -1189,8 +1189,19 @@ const carta = [
         "Campari, ginebra Seagram's, vermut vermell i gel.",
         "Кампари, джин Seagram's, красный вермут и лёд.",
         "Campari, gin Seagram's, vermute tinto e gelo."
-      ), "7,00 €")
+      ), "7,00 €"),
 
+      
+      P("Tinto de verano", T(
+        "Vino tinto con Fanta Limón y un toque fresco de naranja.",
+        "Vino rosso con Fanta al limone e un fresco tocco d’arancia.",
+        "Red wine with Fanta Lemon and a refreshing touch of orange.",
+        "Vin rouge au Fanta citron, avec une touche fraîche d’orange.",
+        "Rotwein mit Fanta Zitrone und einer frischen Orangennote.",
+        "Vi negre amb Fanta de llimona i un toc fresc de taronja.",
+        "Красное вино с лимонной Фантой и освежающей ноткой апельсина.",
+        "Vinho tinto com Fanta Limão e um toque refrescante de laranja."
+      ), "4,80 €"),
     ]
   }
 
