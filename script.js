@@ -235,7 +235,7 @@ const carta = [
       "Entradas"
     ),
 
-    imagen: "images/burrata.jpg",
+    imagen: "images/antipasti.jpeg",
 
     productos: [
 
@@ -272,28 +272,6 @@ const carta = [
         "Tomate, mozzarella de búfala, salada verde, azeitonas e pesto."
       ), "14,50 €"),
 
-      P("Ensalada César", T(
-        "Hojas verdes, pollo, parmesano, pan tostado y salsa César.",
-        "Insalata mista, pollo, parmigiano, crostini e salsa Caesar.",
-        "Mixed greens, chicken, Parmesan, croutons and Caesar dressing.",
-        "Salade verte, poulet, parmesan, croûtons et sauce César.",
-        "Blattsalat, Hähnchen, Parmesan, Croutons und Caesar-Dressing.",
-        "Fulles verdes, pollastre, parmesà, crostons i salsa Cèsar.",
-        "Листовой салат, курица, пармезан, гренки и соус Цезарь.",
-        "Salada verde, frango, parmesão, croutons e molho César."
-      ), "14,00 €"),
-
-      P("Vitello Tonnato", T(
-        "Ternera con salsa de atún y alcaparras.",
-        "Vitello con salsa tonnata e capperi.",
-        "Veal with tuna sauce and capers.",
-        "Veau à la sauce au thon et aux câpres.",
-        "Kalbfleisch mit Thunfischsauce und Kapern.",
-        "Vedella amb salsa de tonyina i tàperes.",
-        "Телятина под соусом из тунца с каперсами.",
-        "Vitela com molho de atum e alcaparras."
-      ), "15,00 €"),
-
       P("Melanzane alla Parmigiana", T(
         "Berenjenas con salsa de tomate, mozzarella y parmesano.",
         "Melanzane con salsa di pomodoro, mozzarella e parmigiano.",
@@ -326,7 +304,7 @@ const carta = [
       "Tábuas italianas"
     ),
 
-    imagen: "images/tagliere.jpg",
+    imagen: "images/tablas.jpeg",
 
     productos: [
 
@@ -460,14 +438,14 @@ const carta = [
       ), "13,50 €", "10,50 €"),
 
       P("Pietro", T(
-        "Speck italiano, queso de búfala, rúcula y pasta de aceitunas negras.",
-        "Speck italiano, mozzarella di bufala, rucola e paté di olive nere.",
-        "Italian speck, buffalo mozzarella, rocket and black olive paste.",
-        "Speck italien, mozzarella de bufflonne, roquette et tapenade d'olives noires.",
-        "Italienischer Speck, Büffelmozzarella, Rucola und schwarze Olivenpaste.",
-        "Speck italià, mozzarella de búfala, ruca i pasta d'olives negres.",
-        "Итальянский шпек, буйволиная моцарелла, руккола и паста из чёрных оливок.",
-        "Speck italiano, mozzarella de búfala, rúcula e pasta de azeitonas pretas."
+        "Speck italiano, queso de búfala, rúcula y olivas negras.",
+        "Speck italiano, mozzarella di bufala, rucola e olive nere.",
+        "Italian speck, buffalo mozzarella, rocket and black olives.",
+        "Speck italien, mozzarella de bufflonne, roquette et olives noires.",
+        "Italienischer Speck, Büffelmozzarella, Rucola und schwarze Oliven.",
+        "Speck italià, mozzarella de búfala, ruca i olives negres.",
+        "Итальянский шпек, буйволиная моцарелла, руккола и чёрные оливки.",
+        "Speck italiano, mozzarella de búfala, rúcula e azeitonas pretas."
       ), "13,00 €", "10,00 €"),
 
       P("Salvatore", T(
@@ -518,7 +496,7 @@ const carta = [
 
       // PENDIENTE:
       // Confirmar ingredientes y precio de Margherita.
-      P("Margherita", "", "Consultar precio"),
+      P("Margherita", "", "15,00 €"),
 
       // PENDIENTE:
       // Confirmar ingredientes y tipo de prosciutto.
@@ -818,7 +796,94 @@ const carta = [
         "Cafè curt i concentrat.",
         "Короткий крепкий эспрессо.",
         "Expresso curto e concentrado."
-      ), "1,80 €")
+      ), "1,80 €"),
+            P(T(
+        "Café doble",
+        "Caffè doppio",
+        "Double espresso",
+        "Double expresso",
+        "Doppelter Espresso",
+        "Cafè doble",
+        "Двойной эспрессо",
+        "Café duplo"
+      ), "", "2,20 €"),
+
+      P(T(
+        "Cortado",
+        "Caffè macchiato",
+        "Espresso with a dash of milk",
+        "Café noisette",
+        "Espresso mit einem Schuss Milch",
+        "Tallat",
+        "Эспрессо с небольшим количеством молока",
+        "Café com um pouco de leite"
+      ), "", "2,00 €"),
+
+      P(T(
+        "Espresso con hielo",
+        "Espresso con ghiaccio",
+        "Espresso with ice",
+        "Expresso avec glaçons",
+        "Espresso mit Eiswürfeln",
+        "Espresso amb gel",
+        "Эспрессо со льдом",
+        "Expresso com gelo"
+      ), "", "2,00 €"),
+
+      P(T(
+        "Carajillo con Baileys",
+        "Caffè corretto al Baileys",
+        "Coffee with Baileys",
+        "Café au Baileys",
+        "Kaffee mit Baileys",
+        "Cigaló amb Baileys",
+        "Кофе с Baileys",
+        "Café com Baileys"
+      ), "", "2,70 €"),
+
+      P(T(
+        "Carajillo con hielo",
+        "Caffè corretto con ghiaccio",
+        "Coffee with liqueur and ice",
+        "Café avec liqueur et glaçons",
+        "Kaffee mit Likör und Eiswürfeln",
+        "Cigaló amb gel",
+        "Кофе с ликёром и льдом",
+        "Café com licor e gelo"
+      ), "", "2,60 €"),
+
+      P(T(
+        "Café con leche y hielo",
+        "Caffè con latte e ghiaccio",
+        "Coffee with milk and ice",
+        "Café au lait avec glaçons",
+        "Milchkaffee mit Eiswürfeln",
+        "Cafè amb llet i gel",
+        "Кофе с молоком и льдом",
+        "Café com leite e gelo"
+      ), "", "2,30 €"),
+
+      P(T(
+        "Cortado con hielo",
+        "Caffè macchiato con ghiaccio",
+        "Espresso with a dash of milk and ice",
+        "Café noisette avec glaçons",
+        "Espresso mit etwas Milch und Eiswürfeln",
+        "Tallat amb gel",
+        "Эспрессо с небольшим количеством молока и льдом",
+        "Café com um pouco de leite e gelo"
+      ), "", "2,10 €"),
+
+      P(T(
+        "Infusión",
+        "Infuso",
+        "Herbal tea",
+        "Infusion",
+        "Kräutertee",
+        "Infusió",
+        "Травяной чай",
+        "Infusão"
+      ), "", "2,00 €")
 
     ]
   },
@@ -1188,11 +1253,9 @@ if (categoriaFocaccias && categoriaPinsas) {
           traducir(pinsa.nombre).toLowerCase()
       );
 
-    if (focacciaEquivalente) {
-      pinsa.descripcion =
-        focacciaEquivalente.descripcion;
+    if (focacciaEquivalente && !pinsa.descripcion) {
+      pinsa.descripcion = focacciaEquivalente.descripcion;
     }
-
   });
 
 }
@@ -1200,6 +1263,178 @@ if (categoriaFocaccias && categoriaPinsas) {
 // =========================================
 // INICIALIZACIÓN
 // =========================================
+
+// =====================================
+// APARTADO SIN GLUTEN
+// Mismos precios que la carta general.
+// Pegar después de copiar las descripciones
+// de focaccias a pinsas y antes del arranque.
+// =====================================
+
+// Sustituye el aviso anterior que indicaba suplemento.
+textos.gluten = T(
+  "Opciones sin gluten al mismo precio que la carta general, sin suplemento. No garantizamos la ausencia de trazas por contaminación cruzada en cocina. Consulta al personal antes de pedir.",
+  "Opzioni senza glutine allo stesso prezzo del menu generale, senza supplemento. Non garantiamo l’assenza di tracce dovute a contaminazione crociata in cucina. Consulta il personale prima di ordinare.",
+  "Gluten-free options at the same prices as the main menu, with no surcharge. We cannot guarantee the absence of traces from cross-contamination in the kitchen. Ask staff before ordering.",
+  "Options sans gluten aux mêmes prix que la carte générale, sans supplément. L’absence de traces dues à la contamination croisée en cuisine n’est pas garantie. Consultez le personnel avant de commander.",
+  "Glutenfreie Optionen zu den gleichen Preisen wie auf der Hauptkarte, ohne Aufpreis. Die Abwesenheit von Spuren durch Kreuzkontamination in der Küche ist nicht garantiert. Bitte vor der Bestellung das Personal fragen.",
+  "Opcions sense gluten al mateix preu que la carta general, sense suplement. No garantim l’absència de traces per contaminació encreuada a la cuina. Consulta el personal abans de demanar.",
+  "Безглютеновые варианты по тем же ценам, что и в основном меню, без доплаты. Отсутствие следов из-за перекрёстного загрязнения на кухне не гарантируется. Уточняйте у персонала до заказа.",
+  "Opções sem glúten aos mesmos preços da carta geral, sem suplemento. Não garantimos a ausência de vestígios por contaminação cruzada na cozinha. Consulte a equipa antes de pedir."
+);
+
+// Obtiene una traducción sin depender del idioma activo.
+function textoSinGluten(valor, indice) {
+  if (Array.isArray(valor)) {
+    return valor[indice] || valor[0] || "";
+  }
+
+  return typeof valor === "string" ? valor : "";
+}
+
+// Normaliza los nombres para seleccionar los productos.
+function nombreSinGluten(producto) {
+  return textoSinGluten(producto.nombre, 0)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
+
+const productosSinGluten = [];
+
+const seleccionSinGluten = [
+  {
+    categoria: "focaccias",
+    incluir: () => true
+  },
+  {
+    categoria: "pinsas",
+    incluir: () => true
+  },
+  {
+    categoria: "antipasti",
+    incluir: producto => {
+      const nombre = nombreSinGluten(producto);
+
+      return !nombre.includes("vitello")
+        && !nombre.includes("cesar")
+        && !nombre.includes("caesar");
+    }
+  },
+  {
+    categoria: "pastas",
+    incluir: producto => {
+      const nombre = nombreSinGluten(producto);
+
+      return nombre.includes("fusilli")
+        || nombre.includes("gnocchi")
+        || nombre.includes("noquis");
+    }
+  },
+  {
+    categoria: "postres",
+    incluir: producto => {
+      const nombre = nombreSinGluten(producto);
+
+      return nombre.includes("pannacotta")
+        || nombre.includes("panna cotta")
+        || nombre.includes("tarta de queso")
+        || nombre.includes("cheesecake");
+    }
+  }
+];
+
+// Copia los productos seleccionados.
+// Conserva precio, precio para llevar y traducciones.
+// Los originales de la carta general no se modifican.
+seleccionSinGluten.forEach(seleccion => {
+  const categoria = carta.find(
+    elemento => elemento.id === seleccion.categoria
+  );
+
+  if (!categoria) return;
+
+  categoria.productos
+    .filter(seleccion.incluir)
+    .forEach(producto => {
+      const copia = {
+        ...producto,
+
+        // Ejemplo: "Focaccias · Pietro".
+        nombre: idiomas.map((_, indice) => {
+          const grupo = textoSinGluten(
+            categoria.nombre,
+            indice
+          );
+
+          const nombre = textoSinGluten(
+            producto.nombre,
+            indice
+          );
+
+          return `${grupo} · ${nombre}`;
+        }),
+
+        descripcion: idiomas.map((_, indice) => {
+          const descripcion = textoSinGluten(
+            producto.descripcion,
+            indice
+          );
+
+          // Fusilli y ñoquis muestran todas las salsas
+          // que figuran en la categoría de pastas.
+          if (
+            seleccion.categoria === "pastas"
+            && categoria.nota
+          ) {
+            const salsas = textoSinGluten(
+              categoria.nota,
+              indice
+            );
+
+            return [descripcion, salsas]
+              .filter(Boolean)
+              .join("\n");
+          }
+
+          return descripcion;
+        })
+      };
+
+      productosSinGluten.push(copia);
+    });
+});
+
+// Evita duplicar la categoría si ya existía.
+const posicionSinGluten = carta.findIndex(
+  categoria => categoria.id === "sin-gluten"
+);
+
+if (posicionSinGluten !== -1) {
+  carta.splice(posicionSinGluten, 1);
+}
+
+// Aparece como primera categoría del menú.
+// La navegación y el buscador existentes la incorporan.
+carta.unshift({
+  id: "sin-gluten",
+
+  nombre: T(
+    "Sin gluten",
+    "Senza glutine",
+    "Gluten-free",
+    "Sans gluten",
+    "Glutenfrei",
+    "Sense gluten",
+    "Без глютена",
+    "Sem glúten"
+  ),
+
+  nota: textos.gluten,
+
+  productos: productosSinGluten
+});
 
 document.addEventListener("DOMContentLoaded", () => {
 
@@ -1267,6 +1502,105 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     document.documentElement.lang = idioma;
+        const gruposTextos = {
+      ca: [
+        "Celebra a la italiana!",
+        "Per persona · IVA inclòs",
+        "Menú per a grups amb entrants, pinses i focaccies, degustació de postres i una beguda a escollir. Panettone clàssic i copa de cava per brindar.",
+        "Grups de 8 a 16 persones.",
+        "10% de descompte en el menú, de diumenge a dijous.",
+        "Senyal del 30% per reservar. Si no s'arriba al mínim, es cobra el menú per a 8 persones. Pagament conjunt, sense comptes separats. Es demana puntualitat. Per a factures, faciliteu les dades almenys dos dies abans.",
+        "Reserva per WhatsApp"
+      ],
+
+      es: [
+        "¡Celebra a la italiana!",
+        "Por persona · IVA incluido",
+        "Menú para grupos con entrantes, pinsas y focaccias, degustación de postres y una bebida a elección. Panettone clásico y copa de cava para brindar.",
+        "Grupos de 8 a 16 personas.",
+        "10% de descuento en el menú, de domingo a jueves.",
+        "Señal del 30% para reservar. Si no se alcanza el mínimo, se cobra el menú para 8 personas. Pago conjunto, sin cuentas separadas. Se pide puntualidad. Para facturas, facilita los datos al menos dos días antes.",
+        "Reservar por WhatsApp"
+      ],
+
+      it: [
+        "Festeggia all'italiana!",
+        "A persona · IVA inclusa",
+        "Menu per gruppi con antipasti, pinse e focacce, degustazione di dolci e una bevanda a scelta. Panettone classico e un calice di cava per brindare.",
+        "Gruppi da 8 a 16 persone.",
+        "10% di sconto sul menu, dalla domenica al giovedì.",
+        "Acconto del 30% per prenotare. Se non si raggiunge il minimo, viene addebitato il menu per 8 persone. Conto unico, senza pagamenti separati. Si richiede puntualità. Per la fattura, fornire i dati almeno due giorni prima.",
+        "Prenota su WhatsApp"
+      ],
+
+      en: [
+        "Celebrate the Italian way!",
+        "Per person · VAT included",
+        "Group menu with starters, pinsas and focaccias, a dessert tasting and one drink of your choice. Classic panettone and a glass of cava for a toast.",
+        "Groups of 8 to 16 people.",
+        "10% off the menu, Sunday to Thursday.",
+        "A 30% deposit is required to book. If the minimum is not reached, the menu for 8 people will be charged. One bill, no separate payments. Please arrive on time. For an invoice, provide your details at least two days in advance.",
+        "Book on WhatsApp"
+      ],
+
+      fr: [
+        "Fêtez à l'italienne !",
+        "Par personne · TVA comprise",
+        "Menu de groupe avec entrées, pinsas et focaccias, dégustation de desserts et une boisson au choix. Panettone classique et une coupe de cava pour trinquer.",
+        "Groupes de 8 à 16 personnes.",
+        "10% de réduction sur le menu, du dimanche au jeudi.",
+        "Acompte de 30% pour réserver. Si le minimum n'est pas atteint, le menu pour 8 personnes sera facturé. Addition unique, sans paiements séparés. Merci d'être ponctuels. Pour une facture, fournir les coordonnées au moins deux jours avant.",
+        "Réserver sur WhatsApp"
+      ],
+
+      de: [
+        "Feiern auf italienische Art!",
+        "Pro Person · inklusive MwSt.",
+        "Gruppenmenü mit Vorspeisen, Pinsa und Focaccia, Dessertauswahl und einem Getränk nach Wahl. Klassischer Panettone und ein Glas Cava zum Anstoßen.",
+        "Gruppen von 8 bis 16 Personen.",
+        "10% Rabatt auf das Menü, Sonntag bis Donnerstag.",
+        "30% Anzahlung bei Reservierung. Wird die Mindestzahl nicht erreicht, wird das Menü für 8 Personen berechnet. Eine gemeinsame Rechnung, keine getrennten Zahlungen. Bitte pünktlich erscheinen. Rechnungsdaten mindestens zwei Tage vorher übermitteln.",
+        "Über WhatsApp reservieren"
+      ],
+
+      ru: [
+        "Празднуйте по-итальянски!",
+        "За человека · НДС включён",
+        "Меню для групп: закуски, пинсы и фокаччи, дегустация десертов и один напиток на выбор. Классический панеттоне и бокал кавы для тоста.",
+        "Группы от 8 до 16 человек.",
+        "Скидка 10% на меню с воскресенья по четверг.",
+        "Для бронирования требуется предоплата 30%. Если гостей меньше минимального количества, оплачивается меню на 8 человек. Общий счёт, без раздельной оплаты. Просим приходить вовремя. Для выставления счёта передайте реквизиты минимум за два дня.",
+        "Забронировать в WhatsApp"
+      ],
+
+      pt: [
+        "Celebre à italiana!",
+        "Por pessoa · IVA incluído",
+        "Menu para grupos com entradas, pinsas e focaccias, degustação de sobremesas e uma bebida à escolha. Panettone clássico e uma taça de cava para brindar.",
+        "Grupos de 8 a 16 pessoas.",
+        "10% de desconto no menu, de domingo a quinta-feira.",
+        "Sinal de 30% para reservar. Se não for atingido o mínimo, será cobrado o menu para 8 pessoas. Conta única, sem pagamentos separados. Pede-se pontualidade. Para fatura, forneça os dados pelo menos dois dias antes.",
+        "Reservar pelo WhatsApp"
+      ]
+    };
+
+    const gruposIds = [
+      "grupos-titulo",
+      "grupos-precio-nota",
+      "grupos-descripcion",
+      "grupos-personas",
+      "grupos-descuento",
+      "grupos-condiciones",
+      "grupos-reservar"
+    ];
+
+    gruposIds.forEach((id, indice) => {
+      const elemento = document.getElementById(id);
+
+      if (elemento) {
+        elemento.textContent = gruposTextos[idioma][indice];
+      }
+    });
     const ui = interfaz[idioma];
     document.getElementById("titulo-novedades").textContent = ui[0];
     document.getElementById("resena-google").textContent = ui[1];

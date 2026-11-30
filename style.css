@@ -1475,3 +1475,134 @@ button { min-height:44px; }
 .portada::after {
   content: none;
 }
+
+/* Acceso al apartado sin gluten */
+.acceso-sin-gluten {
+  text-align: center;
+  padding: 20px 16px;
+}
+
+.acceso-sin-gluten a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 24px;
+  background: #07543c;
+  color: #fffdf8;
+  border: 2px solid #c4a46b;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.acceso-sin-gluten a:hover {
+  background: #043a2a;
+}
+
+.acceso-sin-gluten a:focus-visible {
+  outline: 3px solid #c4a46b;
+  outline-offset: 4px;
+}
+
+/* Apartado sin gluten */
+#seccion-sin-gluten {
+  border: 2px solid #c4a46b;
+  background: #fffdf8;
+}
+
+#seccion-sin-gluten .nota-categoria {
+  background: #f7f0e1;
+  color: #07543c;
+  font-style: normal;
+  line-height: 1.7;
+  padding: 18px;
+}
+
+#seccion-sin-gluten .producto-descripcion {
+  white-space: pre-line;
+}
+
+/* Novedad: menú para grupos */
+.novedad-grupos {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: 30px;
+  align-items: center;
+  margin: 24px 0 36px;
+  padding: 24px;
+  background: #fffdf8;
+  border: 2px solid #c4a46b;
+  border-radius: 18px;
+}
+
+.novedad-grupos-imagen {
+  display: block;
+}
+
+.novedad-grupos-imagen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.novedad-grupos-texto {
+  min-width: 0;
+  color: #07543c;
+}
+
+.novedad-grupos-texto h3 {
+  margin: 12px 0;
+  font-size: clamp(26px, 4vw, 38px);
+  line-height: 1.2;
+}
+
+.novedad-grupos-texto p {
+  margin-bottom: 14px;
+}
+
+.novedad-grupos-texto .grupos-precio {
+  margin-bottom: 0;
+  font-size: clamp(36px, 6vw, 52px);
+  font-weight: 800;
+}
+
+#grupos-personas,
+#grupos-descuento {
+  font-weight: 700;
+}
+
+#grupos-condiciones {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #51483c;
+}
+
+#seccion-antipasti .imagen-categoria,
+#seccion-tablas .imagen-categoria {
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .novedad-grupos {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 16px;
+  }
+
+  .novedad-grupos-imagen {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+}
+
+/* Pegar al final de style.css */
+#seccion-sin-gluten .nota-categoria {
+  font-size: clamp(18px, 2.5vw, 22px);
+  font-weight: 400;
+  line-height: 1.0;
+  padding: 24px;
+}
