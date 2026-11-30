@@ -1604,3 +1604,51 @@ button { min-height:44px; }
   line-height: 1.6;
   padding: 18px;
 }
+/* Pegar al final de style.css */
+#resena-google {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 64px;
+  padding: 14px 24px 14px 56px;
+  background: #f7f0e1;
+  color: #07543c;
+  border: 2px solid #c4a46b;
+  border-radius: 30px;
+  box-shadow: 0 5px 18px #0002;
+  font-weight: 700;
+}
+
+#resena-google::before {
+  content: "★★★★★";
+  position: absolute;
+  top: -48px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #c4a46b;
+  font-size: 25px;
+  line-height: 1;
+  letter-spacing: 5px;
+  white-space: nowrap;
+  text-shadow: 0 2px 6px #0003;
+}
+
+#resena-google::after {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  background: url("https://www.gstatic.com/images/branding/product/1x/gsa_48dp.png")
+    center / contain no-repeat;
+}
+
+#resena-google:hover {
+  background: #eee0c5;
+  color: #043a2a;
+  border-color: #d9b979;
+}
