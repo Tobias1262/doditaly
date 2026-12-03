@@ -1284,16 +1284,15 @@ if (categoriaFocaccias && categoriaPinsas) {
 
 // Sustituye el aviso anterior que indicaba suplemento.
 textos.gluten = T(
-  "Opciones sin gluten al mismo precio que la carta general, sin suplemento. No garantizamos la ausencia de trazas por contaminación cruzada en cocina. Consulta al personal antes de pedir.",
-  "Opzioni senza glutine allo stesso prezzo del menu generale, senza supplemento. Non garantiamo l’assenza di tracce dovute a contaminazione crociata in cucina. Consulta il personale prima di ordinare.",
-  "Gluten-free options at the same prices as the main menu, with no surcharge. We cannot guarantee the absence of traces from cross-contamination in the kitchen. Ask staff before ordering.",
-  "Options sans gluten aux mêmes prix que la carte générale, sans supplément. L’absence de traces dues à la contamination croisée en cuisine n’est pas garantie. Consultez le personnel avant de commander.",
-  "Glutenfreie Optionen zu den gleichen Preisen wie auf der Hauptkarte, ohne Aufpreis. Die Abwesenheit von Spuren durch Kreuzkontamination in der Küche ist nicht garantiert. Bitte vor der Bestellung das Personal fragen.",
-  "Opcions sense gluten al mateix preu que la carta general, sense suplement. No garantim l’absència de traces per contaminació encreuada a la cuina. Consulta el personal abans de demanar.",
-  "Безглютеновые варианты по тем же ценам, что и в основном меню, без доплаты. Отсутствие следов из-за перекрёстного загрязнения на кухне не гарантируется. Уточняйте у персонала до заказа.",
-  "Opções sem glúten aos mesmos preços da carta geral, sem suplemento. Não garantimos a ausência de vestígios por contaminação cruzada na cozinha. Consulte a equipa antes de pedir."
+  "Las focaccias y pinsas sin gluten llevan un suplemento de 1,80 €, ya incluido en los precios de este apartado, tanto en mesa como para llevar. Los demás productos mantienen el precio de la carta general. No garantizamos la ausencia de trazas por contaminación cruzada en cocina. Consulta al personal antes de pedir.",
+  "Le focacce e pinse senza glutine prevedono un supplemento di 1,80 €, già incluso nei prezzi di questa sezione, sia al tavolo sia da asporto. Gli altri prodotti mantengono i prezzi del menu generale. Non garantiamo l’assenza di tracce dovute a contaminazione crociata in cucina. Consulta il personale prima di ordinare.",
+  "Gluten-free focaccias and pinsas have a €1.80 surcharge, already included in this section’s prices for both dine-in and takeaway. Other products retain the main menu prices. We cannot guarantee the absence of traces from cross-contamination in the kitchen. Ask staff before ordering.",
+  "Les focaccias et pinsas sans gluten ont un supplément de 1,80 €, déjà inclus dans les prix de cette rubrique, sur place comme à emporter. Les autres produits conservent les prix de la carte générale. L’absence de traces dues à la contamination croisée en cuisine n’est pas garantie. Consultez le personnel avant de commander.",
+  "Für glutenfreie Focaccia und Pinsa gilt ein Aufpreis von 1,80 €, der in den Preisen dieses Abschnitts bereits enthalten ist, sowohl vor Ort als auch zum Mitnehmen. Für die anderen Produkte gelten die Preise der Hauptkarte. Die Abwesenheit von Spuren durch Kreuzkontamination in der Küche ist nicht garantiert. Bitte vor der Bestellung das Personal fragen.",
+  "Les focaccies i pinses sense gluten porten un suplement d’1,80 €, ja inclòs en els preus d’aquest apartat, tant a taula com per emportar. Els altres productes mantenen el preu de la carta general. No garantim l’absència de traces per contaminació encreuada a la cuina. Consulta el personal abans de demanar.",
+  "За безглютеновые фокаччи и пинсы предусмотрена доплата 1,80 €, уже включённая в цены этого раздела как для обслуживания за столом, так и навынос. Остальные блюда сохраняют цены основного меню. Отсутствие следов из-за перекрёстного загрязнения на кухне не гарантируется. Уточняйте у персонала до заказа.",
+  "As focaccias e pinsas sem glúten têm um suplemento de 1,80 €, já incluído nos preços desta secção, tanto para consumo no local como para levar. Os restantes produtos mantêm os preços da carta geral. Não garantimos a ausência de vestígios por contaminação cruzada na cozinha. Consulte a equipa antes de pedir."
 );
-
 // Obtiene una traducción sin depender del idioma activo.
 function textoSinGluten(valor, indice) {
   if (Array.isArray(valor)) {
@@ -1413,9 +1412,47 @@ seleccionSinGluten.forEach(seleccion => {
         })
       };
 
+            // Suplemento exclusivo de focaccias y pinsas sin gluten.
+      if (
+        seleccion.categoria === "focaccias" ||
+        seleccion.categoria === "pinsas"
+      ) {
+        const sumarSuplemento = precio => {
+          if (typeof precio !== "string") return precio;
+
+          const coincidencia = precio.trim().match(
+            /^(\d+(?:[.,]\d{1,2})?)\s*€$/
+          );
+
+          // Conserva textos como "Consultar precio".
+          if (!coincidencia) return precio;
+
+          const centimos = Math.round(
+            Number(coincidencia[1].replace(",", ".")) * 100
+          );
+
+          return ((centimos + 180) / 100)
+            .toFixed(2)
+            .replace(".", ",") + " €";
+        };
+
+        copia.precio = sumarSuplemento(copia.precio);
+        copia.llevar = sumarSuplemento(copia.llevar);
+      }
+
+    
       productosSinGluten.push(copia);
     });
 });
+
+
+
+// Aparece como primera categoría del menú.
+// La navegación y el buscador existentes la incorporan.
+// =====================================
+// UBICACIÓN DEL APARTADO SIN GLUTEN
+// Después de Postres y antes de Cafés.
+// =====================================
 
 // Evita duplicar la categoría si ya existía.
 const posicionSinGluten = carta.findIndex(
@@ -1426,9 +1463,9 @@ if (posicionSinGluten !== -1) {
   carta.splice(posicionSinGluten, 1);
 }
 
-// Aparece como primera categoría del menú.
-// La navegación y el buscador existentes la incorporan.
-carta.unshift({
+// Crear la categoría con los productos y precios
+// preparados en el bloque anterior.
+const categoriaSinGluten = {
   id: "sin-gluten",
 
   nombre: T(
@@ -1445,7 +1482,19 @@ carta.unshift({
   nota: textos.gluten,
 
   productos: productosSinGluten
-});
+};
+
+// Buscar dónde comienza la categoría Cafés.
+const posicionCafes = carta.findIndex(
+  categoria => categoria.id === "cafes"
+);
+
+// Insertar Sin gluten justo antes de Cafés.
+if (posicionCafes !== -1) {
+  carta.splice(posicionCafes, 0, categoriaSinGluten);
+} else {
+  carta.push(categoriaSinGluten);
+}
 
 document.addEventListener("DOMContentLoaded", () => {
 
